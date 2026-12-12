@@ -1,0 +1,1 @@
+SELF BOT safe bot dashboard preview. Open index.html in a browser. UI only; connect a secure backend and official Discord bot. No personal-account tokens, self-bot automation, or unsolicited mass messaging. Announcements should be opt-in and rate-limited.
